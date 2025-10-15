@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">POST2PMOBILE</string>
+    <string name="title_pantai_kenawa">Pesona Pantai Kenawa, Destinasi Bahari Sumbawa</string>
+    <string name="title_kuliner_sepat">Mencicipi Sate Ikan Sepat, Kuliner Khas Sumbawa</string>
+    <string name="title_tradisi_pacuan">Tradisi Pacuan Kuda: Beruji Adrenalin Joki Cilik</string>
+    <string name="title_gunung_tambora">Mendaki Gunung Tambora, Saksi Bisu Letusan Dahsyat</string>
+
+    <string name="desc_pantai_kenawa">Pantai Kenawa menawarkan pemandangan savana, bukit kecil, dan air laut biru jernih yang menakjubkan. Tempat ini sempurna untuk snorkeling, camping, dan menikmati matahari terbenam.</string>
+    <string name="desc_kuliner_sepat">Sate Ikan Sepat adalah hidangan khas Sumbawa yang terbuat dari ikan sepat segar yang dibakar dengan bumbu kacang pedas. Rasanya gurih, manis, dan sedikit asam, sangat menggugah selera.</string>
+    <string name="desc_tradisi_pacuan">Pacuan kuda tradisional (Jaran Sasambo) adalah tradisi unik di Sumbawa, di mana anak-anak menunggang kuda tanpa pelana. Ini adalah pertunjukan budaya yang memacu adrenalin dan menarik wisatawan.</string>
+    <string name="desc_gunung_tambora">Gunung Tambora di Sumbawa adalah salah satu gunung berapi paling terkenal di dunia. Mendakinya menawarkan pemandangan kawah raksasa raksasa dan hutan tropis yang lebat, cocok untuk petualang sejati.</string>
+
+    <string name="bidang_bahari">• Bidang: Destinasi Bahari</string>
+    <string name="bidang_kuliner">• Bidang: Warisan Kuliner</string>
+    <string name="bidang_budaya">• Bidang: Budaya dan tradisi; Adat</string>
+    <string name="bidang_pegunungan">• Bidang: Ekowisata Pegunungan</string>
+    <string name="btn_suka">Suka</string>
+    <string name="btn_bagikan">Bagikan</string>
+    <string name="btn_aksi_tetap">Tambahkan Aksi di Bawah</string>
+
+</resources>
